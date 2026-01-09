@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Big Planetarium | Visit us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- useful link for skipping -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <!-- name of the site with a short message -->
+    <div class="brand">
+      <span class="logo" aria-hidden="true">🪐</span>
+      <div>
+        <h1 class="site-title">Big Planetarium</h1>
+        <p class="site-tagline">Spend a day with us.</p>
+      </div>
+    </div>
+
+    <!-- navigation at the top -->
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="earth.html">Planet: Earth</a>
+      <a href="visit.html" aria-current="page">Visit us</a>
+    </nav>
+
+    <!-- image with the logo in top right corner -->
+    <img
+      class="header-logo"
+      src="images/planetarium-logo.png"
+      alt="Big Planetarium logo"
+    >
+  </header>
+
+  <main id="main">
+    <!-- info for visit -->
+    <section class="card" aria-labelledby="visit-title">
+      <h2 id="visit-title">Visit us in Bristol</h2>
+      <p>
+        We are located at 1 Millennium Square, Anchor Rd, Bristol. Let us know that you are coming,
+        prepare your visit ahead by calling us on 02476/559774.
+      </p>
+    </section>
+
+    <!-- contact form -->
+    <section class="card" aria-labelledby="contact-title">
+      <h2 id="contact-title">Ask a question</h2>
+      <p class="small-note">Send your enquery today.</p>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+
+        <div class="field">
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic">
+            <option value="plan-visit">Plan a visit</option>
+            <option value="schools">School visits</option>
+            <option value="tickets">Tickets</option>
+            <option value="refund">Refund</option>
+            <option value="accessibility">Accessibility</option>
+            <option value="other-queries">Other queries</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+
+        <button class="primary-button" type="submit">Submit</button>
+      </form>
+    </section>
+
+    <!-- accessibility FAQ accordion -->
+    <section class="card" aria-labelledby="faq-title">
+      <h2 id="faq-title">Accessibility FAQ</h2>
+
+      <div class="accordion">
+        <button
+          class="accordion-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="panel-a"
+          data-accordion="true"
+        >
+          Is this site keyboard friendly?
+        </button>
+        <div class="accordion-panel" id="panel-a" hidden>
+          <p>
+            Of course. By using Tab you can navigate between buttons. Easy to use, the "Skip to main content"
+            is available.
+          </p>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <button
+          class="accordion-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="panel-b"
+          data-accordion="true"
+        >
+          How is the video accessible?
+        </button>
+        <div class="accordion-panel" id="panel-b" hidden>
+          <p>The video controls work with keyboard.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <p>© Big Planetarium.</p>
+  </footer>
+
+  <!-- java script -->
+  <script src="script.js"></script>
+</body>
+</html>

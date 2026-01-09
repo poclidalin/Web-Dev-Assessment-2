@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Big Planetarium | Earth</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- useful link for skipping -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <!-- name of the site with a short message -->
+    <div class="brand">
+      <span class="logo" aria-hidden="true">🪐</span>
+      <div>
+        <h1 class="site-title">Big Planetarium</h1>
+        <p class="site-tagline">Spend a day with us.</p>
+      </div>
+    </div>
+
+    <!-- navigation at the top -->
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="earth.html" aria-current="page">Planet: Earth</a>
+      <a href="visit.html">Visit us</a>
+    </nav>
+
+    <!-- image with the logo in top right corner -->
+    <img
+      class="header-logo"
+      src="images/planetarium-logo.png"
+      alt="Big Planetarium logo"
+    >
+  </header>
+
+  <main id="main">
+    <!-- planet Earth intro -->
+    <section class="hero hero-compact" aria-labelledby="earth-title">
+      <div class="hero-text">
+        <h2 id="earth-title">Earth</h2>
+        <p>
+          Earth is the third planet from the Sun and the only one we know that is habitable and is
+          suitable for life. It has huge oceans, several continents, a living environment where humans
+          may breathe, and a magnetic field that protects it from dangerous radiation from the sun.
+        </p>
+      </div>
+
+      <!-- image -->
+      <figure class="hero-figure">
+        <img
+          src="images/earth.jpg"
+          alt="Picture from space."
+          loading="lazy"
+        >
+        <figcaption>Picture from space.</figcaption>
+      </figure>
+    </section>
+
+    <!-- key facts -->
+    <section class="card" aria-labelledby="facts-title">
+      <h2 id="facts-title">Fast facts</h2>
+
+      <dl class="facts">
+        <div class="fact-row">
+          <dt>Type</dt>
+          <dd>Rocky planet</dd>
+        </div>
+        <div class="fact-row">
+          <dt>Moons</dt>
+          <dd>1 - The Moon</dd>
+        </div>
+        <div class="fact-row">
+          <dt>Day length</dt>
+          <dd>24 hours</dd>
+        </div>
+        <div class="fact-row">
+          <dt>Special feature</dt>
+          <dd>Liquid water on the surface</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- did you know section -->
+    <section class="card" aria-labelledby="didyouknow-title">
+      <h2 id="didyouknow-title">Did you know?</h2>
+
+      <div class="accordion">
+        <button
+          class="accordion-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="panel-1"
+          data-accordion="true"
+        >
+          Why does Earth look blue from space?
+        </button>
+
+        <div class="accordion-panel" id="panel-1" hidden>
+          <p>This is because most of its surface is covered by seas.</p>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <button
+          class="accordion-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="panel-2"
+          data-accordion="true"
+        >
+          What makes Earth habitable?
+        </button>
+
+        <div class="accordion-panel" id="panel-2" hidden>
+          <p>
+            Earth offers liquid water, a temperature range that works for life, and an atmosphere
+            that helps keeping the climate stable and safe.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- video -->
+    <section class="card" aria-labelledby="video-title">
+      <h2 id="video-title">Earth: Today</h2>
+
+      <video controls preload="metadata" width="100%">
+        <source src="media/earth.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <p>© Big Planetarium.</p>
+  </footer>
+
+  <!-- java script -->
+  <script src="script.js"></script>
+</body>
+</html>

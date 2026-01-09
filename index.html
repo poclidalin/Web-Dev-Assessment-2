@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Big Planetarium | The Milky Way</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- useful link for skipping -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <!-- name of the site with a short message -->
+    <div class="brand">
+      <span class="logo" aria-hidden="true">🪐</span>
+      <div>
+        <h1 class="site-title">Big Planetarium</h1>
+        <p class="site-tagline">Spend a day with us.</p>
+      </div>
+    </div>
+
+    <!-- navigation  at the top -->
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="earth.html">Planet: Earth</a>
+      <a href="visit.html">Visit us</a>
+    </nav>
+
+    <!-- image with the logo in top right corner -->
+    <img
+      class="header-logo"
+      src="images/planetarium-logo.png"
+      alt="Big Planetarium logo"
+    >
+  </header>
+
+  <main id="main">
+    <!-- hero section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <h2 id="hero-title">Welcome to the Milky Way</h2>
+        <p>
+          The Milky Way is our home galaxy. It is an enormous crowd of stars, planets, gas, dust,
+          and dark matter that we don't know much about. It is a barred spiral galaxy containing
+          billions of stars, including our Sun. It looks like a brilliant curtain of light over
+          the darkness of the night.
+        </p>
+
+        <!--  JS interaction -->
+        <div class="fact-box" role="region" aria-labelledby="fact-title">
+          <h3 id="fact-title">Quick space fact</h3>
+          <p id="factText" aria-live="polite">
+            Press "New fact" for interactive things.
+          </p>
+          <button class="primary-button" type="button" id="newFactButton">
+            New fact
+          </button>
+        </div>
+      </div>
+
+      <!-- milkyway image -->
+      <figure class="hero-figure">
+        <img
+          src="images/milkyway.jpg"
+          alt="A wide view of the Milky Way galaxy across the night sky"
+          loading="lazy"
+        >
+        <figcaption>Picture of Milky Way galaxy.</figcaption>
+      </figure>
+    </section>
+
+    <!-- window of the solar system and planets -->
+    <section class="card" aria-labelledby="solar-title">
+      <h2 id="solar-title">Planets in our Solar System</h2>
+
+      <div class="planets-layout">
+        <!-- image of the solar system -->
+        <img
+          class="solar-image"
+          src="images/solarsystem.jpg"
+          alt="Diagram showing the planets in our Solar System"
+          loading="lazy"
+        >
+
+        <div>
+          <h3 class="planets-subtitle">The 8 planets</h3>
+          <ul class="planets-list">
+            <li>Mercury</li>
+            <li>Venus</li>
+            <li>Earth</li>
+            <li>Mars</li>
+            <li>Jupiter</li>
+            <li>Saturn</li>
+            <li>Uranus</li>
+            <li>Neptune</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- simple overview content -->
+    <section class="grid" aria-label="Explore the site">
+      <article class="tile">
+        <h3>Explore a planet</h3>
+        <p>Start with our planet - Earth ! We have an atmosphere, oceans and continents.</p>
+        <a class="link-button" href="earth.html">Go to Earth page</a>
+      </article>
+
+      <article class="tile">
+        <h3>Visit us</h3>
+        <p>Find contact details.</p>
+        <a class="link-button" href="visit.html">Go to Visit us</a>
+      </article>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <p>© Big Planetarium.</p>
+  </footer>
+
+  <!-- java script -->
+  <script src="script.js"></script>
+</body>
+</html>
